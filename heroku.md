@@ -69,3 +69,7 @@ It allows us to specify a command that is run after the application has been dep
 https://devcenter.heroku.com/articles/release-phase
 詳細は未検証
 
+### mysql reset方法
+ - production
+heroku rake db:migrate:reset DISABLE_DATABASE_ENVIRONMENT_CHECK=1
+heroku rake db:seed
