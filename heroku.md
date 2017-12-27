@@ -71,5 +71,6 @@ https://devcenter.heroku.com/articles/release-phase
 
 ### mysql reset方法
  - production
+
 heroku rake db:migrate:reset DISABLE_DATABASE_ENVIRONMENT_CHECK=1
 heroku rake db:seed
